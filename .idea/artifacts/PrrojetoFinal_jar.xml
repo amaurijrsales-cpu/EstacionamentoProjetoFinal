@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="PrrojetoFinal:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/PrrojetoFinal_jar</output-path>
+    <root id="archive" name="PrrojetoFinal.jar">
+      <element id="module-output" name="PrrojetoFinal" />
+    </root>
+  </artifact>
+</component>
